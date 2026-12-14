@@ -1,0 +1,28 @@
+- 2404_ps31_01 (beet sonata 31) 
+	- first 10 secs 
+- 2158_bra40_1 (brahms horn sonata 1, hum the violin part) (then also hum the horn part) 
+	- horn in beginning 
+- 2116_brahms_sonata_opus_120-1 (brahms clarinet, hum piano and clarinet) 
+	- beginning clarinet 
+- 2177_gr_rqtf1 (ravel string quartet, any part) 
+	- cello beginning 
+- 2225_prelude7 (bach prelude, left hand) 
+	- beginning left hand 
+- 2302_fugue5 (Bach French fugue) 
+	- first ep top voice 
+- 1811_kv581b (Mozart clarinet quintet, second movement) 
+	- clarinet beginning 
+- 1788_kv_465_1 (Mozart dissonance first movement) 
+	- allegro, first violin 
+- 1805_kv_387_1 (mozart quartet) 
+	- second violin chromatic in beginning 
+- 1728_schubert_op114_3 (schubert quintet) 
+	- beginning piano 
+- 1757_d958-1 (schubert piano sonata, first movement) 
+	- beginning melody 
+- 2104_op64n5_1 (haydn quartet first movement, cello part pref) 
+	- second violin beginning 
+- 2436_ps21_01 (Beethoven Waldstein first movement) 
+	- second theme chromatic part, right hand
+- 2557_ps30_03 (Beethoven 109 third movement) 
+	- theme 

@@ -1,0 +1,15 @@
+filename,piece_id,track_idx,start_time,voice_type
+human_recordings/2404_ps31_01.m4a,2404_ps31_01,0,0.0,primary
+human_recordings/2158_bra40_1.m4a,2158_bra40_1,3,0.0,inner
+human_recordings/2116_brahms_sonata_opus_120-1.m4a,2116_brahms_sonata_opus_120-1,1,2.0,primary
+human_recordings/2177_gr_rqtf1.m4a,2177_gr_rqtf1,5,0.0,inner
+human_recordings/2225_prelude7.m4a,2225_prelude7,1,0.0,inner
+human_recordings/2302_fugue5.m4a,2302_fugue5,0,30.09,primary
+human_recordings/1811_kv581b.m4a,1811_kv581b,3,0.0,primary
+human_recordings/1788_kv_465_1.m4a,1788_kv_465_1,0,88.55,primary
+human_recordings/1805_kv_387_1.m4a,1805_kv_387_1,1,0.0,inner
+human_recordings/1728_schubert_op114_3.m4a,1728_schubert_op114_3,4,0.0,primary
+human_recordings/1757_d958-1.m4a,1757_d958-1,0,0.0,primary
+human_recordings/2104_op64n5_1.m4a,2104_op64n5_1,1,0.0,inner
+human_recordings/2436_ps21_01.m4a,2436_ps21_01,0,66.65,primary
+human_recordings/2557_ps30_03.m4a,2557_ps30_03,0,0.0,primary
