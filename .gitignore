@@ -1,6 +1,7 @@
 # Private vocal recordings & local class docs
 human_recordings/
-*.pdf
+690S_*.pdf
+Final*.pdf
 PLAN.md
 
 # Large dataset / caches / generated audio
@@ -9,6 +10,7 @@ musicnet_midis.tar.gz
 synth_queries/
 *.pt
 *.wav
+*.zip
 
 # Python & OS artifacts
 __pycache__/

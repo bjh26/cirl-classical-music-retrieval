@@ -1,4 +1,4 @@
-"""Single-Shot Bayesian Assistance Game (CIRL) for Classical Music Retrieval."""
+"""CIRL for Classical Music Retrieval."""
 
 from src.config import FS, HOP_SEC, SR, T_FRAMES, WIN_SEC
 from src.cirl_model import build_query_variants, cirl_score_all, marginalize_piece_scores
